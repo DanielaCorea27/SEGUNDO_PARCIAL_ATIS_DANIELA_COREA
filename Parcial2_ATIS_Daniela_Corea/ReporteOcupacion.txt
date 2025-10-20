@@ -1,0 +1,3 @@
+TEORICA: 1 reservas
+LABORATORIO: 0 reservas
+AUDITORIO: 0 reservas
